@@ -1,0 +1,277 @@
+/*
+ * Ayu for MarkEdit - Light / Dark
+ * Requires MarkEdit v1.38.0+. Place in Documents/styles and use a built-in base.
+ * Follows light/dark appearance and preserves your font settings.
+ *
+ * Palette sources:
+ * https://github.com/ayu-theme/ayu-colors
+ * https://github.com/ayu-theme/vscode-ayu/tree/605c9c8504682854d77adc0b630742182a86676b
+ *
+ * MIT License
+ *
+ * Copyright (c) Konstantin Pschera <me@kons.ch> (kons.ch)
+ * Copyright (c) 2016 Ike Kurghinyan
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --ayu-background: #fcfcfc;
+    --ayu-foreground: #020a12a3;
+    --ayu-muted: #021a3c7a;
+    --ayu-accent: #f29718;
+    --ayu-comment: #adaeb1;
+    --ayu-tag: #55b4d4;
+    --ayu-function: #eba400;
+    --ayu-entity: #22a4e6;
+    --ayu-string: #86b300;
+    --ayu-regexp: #4cbf99;
+    --ayu-markup: #f07171;
+    --ayu-keyword: #fa8532;
+    --ayu-special: #e59645;
+    --ayu-constant: #a37acc;
+    --ayu-operator: #f2a191;
+    --ayu-separator: #020a1272;
+    --ayu-tag-bracket: #55b4d480;
+    --ayu-error: #e65050;
+    --ayu-added: #6cbf43;
+    --ayu-modified: #478acc;
+    --ayu-removed: #ff7383;
+    --ayu-added-background: #6cbf431f;
+    --ayu-removed-background: #ff73831f;
+    --ayu-selection: #035bd626;
+    --ayu-selection-match: #6cbf4326;
+    --ayu-search: #ffe29480;
+    --ayu-search-selected: #ffe294;
+    --ayu-line: #021a3c0c;
+    --ayu-line-number: #021a3c31;
+    --ayu-line-number-active: #021a3c62;
+    --ayu-bracket: #021a3c25;
+    --ayu-panel: #fafafa;
+    --ayu-panel-border: #6b7d8f1f;
+    --ayu-panel-selected: #6b7d8f24;
+    --ayu-inline-code-background: #021a3c0c;
+    --ayu-hover: #021a3c12;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .cm-editor {
+    --ayu-background: #10141c;
+    --ayu-foreground: #fcf8ecbd;
+    --ayu-muted: #c4d6fe6b;
+    --ayu-accent: #e6b450;
+    --ayu-comment: #5a6673;
+    --ayu-tag: #39bae6;
+    --ayu-function: #ffb454;
+    --ayu-entity: #59c2ff;
+    --ayu-string: #aad94c;
+    --ayu-regexp: #95e6cb;
+    --ayu-markup: #f07178;
+    --ayu-keyword: #ff8f40;
+    --ayu-special: #e6c08a;
+    --ayu-constant: #d2a6ff;
+    --ayu-operator: #f29668;
+    --ayu-separator: #fcf8ec84;
+    --ayu-tag-bracket: #39bae680;
+    --ayu-error: #d95757;
+    --ayu-added: #70bf56;
+    --ayu-modified: #73b8ff;
+    --ayu-removed: #f26d78;
+    --ayu-added-background: #70bf561f;
+    --ayu-removed-background: #f26d781f;
+    --ayu-selection: #3388ff40;
+    --ayu-selection-match: #70bf5626;
+    --ayu-search: #4c412680;
+    --ayu-search-selected: #4c4126;
+    --ayu-line: #161a24;
+    --ayu-line-number: #c4d6fe46;
+    --ayu-line-number-active: #c4d6fe6b;
+    --ayu-bracket: #c4d6fe20;
+    --ayu-panel: #141821;
+    --ayu-panel-border: #1b1f29;
+    --ayu-panel-selected: #47526640;
+    --ayu-inline-code-background: #fcf8ec0c;
+    --ayu-hover: #c4d6fe12;
+  }
+}
+
+.cm-editor {
+  --markedit-editor-color: var(--ayu-foreground);
+  --markedit-editor-background-color: var(--ayu-background);
+  --markedit-caret-color: var(--ayu-accent);
+  --markedit-selection-background-color: var(--ayu-selection);
+  --markedit-selection-match-color: var(--ayu-foreground);
+  --markedit-selection-match-background-color: var(--ayu-selection-match);
+  --markedit-search-match-color: var(--ayu-foreground);
+  --markedit-search-match-background-color: var(--ayu-search);
+  --markedit-search-match-outline: none;
+  --markedit-search-match-selected-color: var(--ayu-foreground);
+  --markedit-search-match-selected-background-color: var(--ayu-search-selected);
+  --markedit-search-match-selected-box-shadow: none;
+  --markedit-bracket-match-color: var(--ayu-foreground);
+  --markedit-bracket-match-background-color: var(--ayu-bracket);
+  --markedit-bracket-match-box-shadow: none;
+  --markedit-bracket-match-outline: 1px solid var(--ayu-bracket);
+  --markedit-gutter-color: var(--ayu-line-number);
+  --markedit-gutter-background-color: var(--ayu-background);
+  --markedit-gutter-active-color: var(--ayu-line-number-active);
+  --markedit-gutter-active-background-color: transparent;
+  --markedit-fold-color: var(--ayu-muted);
+  --markedit-fold-placeholder-background-color: var(--ayu-inline-code-background);
+  --markedit-invisibles-color: var(--ayu-line-number);
+  --markedit-invisibles-selected-color: var(--ayu-muted);
+  --markedit-line-active-background-color: var(--ayu-line);
+  --markedit-line-active-box-shadow: none;
+  --markedit-completion-background: var(--ayu-panel);
+  --markedit-completion-border-color: var(--ayu-panel-border);
+  --markedit-completion-selected-color: var(--ayu-foreground);
+  --markedit-completion-selected-background: var(--ayu-panel-selected);
+  --markedit-completion-match-color: var(--ayu-accent);
+  --markedit-completion-match-text-shadow: none;
+  --markedit-preview-button-color: var(--ayu-muted);
+  --markedit-preview-button-hover-background-color: var(--ayu-hover);
+
+  --markedit-markdown-heading-color: var(--ayu-string);
+  --markedit-markdown-heading-text-shadow: none;
+  --markedit-markdown-heading-font-weight: bold;
+  --markedit-markdown-heading-font-style: normal;
+  --markedit-markdown-quote-color: var(--ayu-regexp);
+  --markedit-markdown-quote-text-shadow: none;
+  --markedit-markdown-quote-font-weight: normal;
+  --markedit-markdown-quote-font-style: italic;
+  --markedit-markdown-bold-color: var(--ayu-markup);
+  --markedit-markdown-bold-text-shadow: none;
+  --markedit-markdown-bold-font-weight: bold;
+  --markedit-markdown-italic-color: var(--ayu-markup);
+  --markedit-markdown-italic-text-shadow: none;
+  --markedit-markdown-italic-font-style: italic;
+  --markedit-markdown-strikethrough-color: var(--ayu-special);
+  --markedit-markdown-strikethrough-text-shadow: none;
+  --markedit-markdown-link-color: var(--ayu-tag);
+  --markedit-markdown-link-text-shadow: none;
+  --markedit-markdown-link-text-underline-position: under;
+  --markedit-markdown-link-destination-color: var(--ayu-tag);
+  --markedit-markdown-inline-code-color: var(--ayu-operator);
+  --markedit-markdown-inline-code-text-shadow: none;
+  --markedit-markdown-inline-code-background-color: var(--ayu-inline-code-background);
+  --markedit-markdown-divider-color: var(--ayu-comment);
+  --markedit-markdown-divider-text-shadow: none;
+  --markedit-markdown-divider-font-weight: bold;
+  --markedit-markdown-code-info-color: var(--ayu-comment);
+  --markedit-markdown-code-info-text-shadow: none;
+  --markedit-markdown-code-info-font-style: normal;
+  --markedit-markdown-marker-color: var(--ayu-comment);
+  --markedit-markdown-marker-text-shadow: none;
+  --markedit-markdown-list-marker-color: var(--ayu-function);
+  --markedit-markdown-table-marker-color: var(--ayu-tag);
+  --markedit-markdown-quote-marker-color: var(--ayu-regexp);
+  --markedit-markdown-link-marker-color: var(--ayu-tag);
+  --markedit-markdown-code-marker-color: var(--ayu-comment);
+  --markedit-markdown-task-marker-color: var(--ayu-function);
+  --markedit-markdown-code-block-background-color: transparent;
+  --markedit-markdown-frontmatter-background-color: transparent;
+  --markedit-markdown-table-background-color: transparent;
+
+  /* Reset inherited syntax formatting. */
+  --markedit-syntax-name-color: var(--ayu-foreground);
+  --markedit-syntax-name-text-shadow: none;
+  --markedit-syntax-name-font-weight: normal;
+  --markedit-syntax-name-font-style: normal;
+  --markedit-syntax-name-definition-color: var(--ayu-entity);
+  --markedit-syntax-literal-color: var(--ayu-constant);
+  --markedit-syntax-literal-text-shadow: none;
+  --markedit-syntax-literal-font-weight: normal;
+  --markedit-syntax-literal-font-style: normal;
+  --markedit-syntax-meta-color: var(--ayu-comment);
+  --markedit-syntax-meta-text-shadow: none;
+  --markedit-syntax-meta-font-weight: normal;
+  --markedit-syntax-meta-font-style: normal;
+  --markedit-syntax-processing-instruction-color: var(--ayu-keyword);
+  --markedit-syntax-comment-color: var(--ayu-comment);
+  --markedit-syntax-comment-text-shadow: none;
+  --markedit-syntax-comment-font-weight: normal;
+  --markedit-syntax-comment-font-style: italic;
+  --markedit-syntax-keyword-color: var(--ayu-keyword);
+  --markedit-syntax-keyword-text-shadow: none;
+  --markedit-syntax-keyword-font-weight: normal;
+  --markedit-syntax-keyword-font-style: normal;
+  --markedit-syntax-keyword-operator-color: var(--ayu-operator);
+  --markedit-syntax-self-color: var(--ayu-tag);
+  --markedit-syntax-self-font-style: italic;
+  --markedit-syntax-null-color: var(--ayu-constant);
+  --markedit-syntax-unit-color: var(--ayu-constant);
+  --markedit-syntax-operator-color: var(--ayu-operator);
+  --markedit-syntax-operator-text-shadow: none;
+  --markedit-syntax-operator-font-weight: normal;
+  --markedit-syntax-operator-font-style: normal;
+  --markedit-syntax-punctuation-color: var(--ayu-foreground);
+  --markedit-syntax-punctuation-text-shadow: none;
+  --markedit-syntax-punctuation-font-weight: normal;
+  --markedit-syntax-punctuation-font-style: normal;
+  --markedit-syntax-separator-color: var(--ayu-separator);
+  --markedit-syntax-bracket-curly-special-color: var(--ayu-keyword);
+  --markedit-syntax-bracket-angle-color: var(--ayu-tag-bracket);
+  --markedit-syntax-string-color: var(--ayu-string);
+  --markedit-syntax-string-special-color: var(--ayu-regexp);
+  --markedit-syntax-character-color: var(--ayu-regexp);
+  --markedit-syntax-regular-expression-color: var(--ayu-regexp);
+  --markedit-syntax-escape-color: var(--ayu-regexp);
+  --markedit-syntax-url-color: var(--ayu-tag);
+  --markedit-syntax-atom-color: var(--ayu-constant);
+  --markedit-syntax-boolean-color: var(--ayu-constant);
+  --markedit-syntax-number-color: var(--ayu-constant);
+  --markedit-syntax-variable-color: var(--ayu-foreground);
+  --markedit-syntax-variable-definition-color: var(--ayu-foreground);
+  --markedit-syntax-property-color: var(--ayu-markup);
+  --markedit-syntax-property-definition-color: var(--ayu-markup);
+  --markedit-syntax-function-color: var(--ayu-function);
+  --markedit-syntax-function-property-color: var(--ayu-function);
+  --markedit-syntax-type-color: var(--ayu-entity);
+  --markedit-syntax-type-definition-color: var(--ayu-entity);
+  --markedit-syntax-class-color: var(--ayu-entity);
+  --markedit-syntax-namespace-color: var(--ayu-string);
+  --markedit-syntax-attribute-color: var(--ayu-function);
+  --markedit-syntax-annotation-color: var(--ayu-special);
+  --markedit-syntax-tag-color: var(--ayu-tag);
+  --markedit-syntax-label-color: var(--ayu-entity);
+  --markedit-syntax-constant-color: var(--ayu-constant);
+  --markedit-syntax-macro-color: var(--ayu-special);
+  --markedit-syntax-variable-special-color: var(--ayu-special);
+  --markedit-syntax-inserted-color: var(--ayu-added);
+  --markedit-syntax-inserted-background-color: var(--ayu-added-background);
+  --markedit-syntax-inserted-text-shadow: none;
+  --markedit-syntax-inserted-font-weight: normal;
+  --markedit-syntax-inserted-font-style: normal;
+  --markedit-syntax-deleted-color: var(--ayu-removed);
+  --markedit-syntax-deleted-background-color: var(--ayu-removed-background);
+  --markedit-syntax-deleted-text-shadow: none;
+  --markedit-syntax-deleted-font-weight: normal;
+  --markedit-syntax-deleted-font-style: normal;
+  --markedit-syntax-changed-color: var(--ayu-modified);
+  --markedit-syntax-changed-text-shadow: none;
+  --markedit-syntax-changed-font-weight: normal;
+  --markedit-syntax-changed-font-style: normal;
+  --markedit-syntax-invalid-color: var(--ayu-error);
+  --markedit-syntax-invalid-border-bottom: 1px dotted var(--ayu-error);
+  --markedit-syntax-invalid-text-shadow: none;
+  --markedit-syntax-invalid-font-weight: normal;
+  --markedit-syntax-invalid-font-style: normal;
+}
