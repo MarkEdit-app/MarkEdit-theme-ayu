@@ -133,7 +133,6 @@
   --markedit-gutter-color: var(--ayu-line-number);
   --markedit-gutter-background-color: var(--ayu-background);
   --markedit-gutter-active-color: var(--ayu-line-number-active);
-  --markedit-gutter-active-background-color: transparent;
   --markedit-fold-color: var(--ayu-muted);
   --markedit-fold-placeholder-background-color: var(--ayu-inline-code-background);
   --markedit-invisibles-color: var(--ayu-line-number);
